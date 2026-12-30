@@ -1,60 +1,71 @@
-# The Crafty Cookie — design concept notes
+# The Crafty Cookie — design concept notes (revised entry)
 
 Unofficial design concept. Not affiliated with The Crafty Cookie.
 
-## Sources used (accessed 2026-12-30 UTC)
-1. Bakesy storefront given in the task: https://bakesy.shop/b/the-crafty-cookie
-   - All 25 menu items and prices, cookie pricing and add-ons, deposit/balance terms,
-     rush fees, 4% card fee, pick-up-only policy, typical Friday pick-up, closed Saturday,
-     and the baker's self-description ("Mother, wife, Mimi, sugar artist; loves to travel,
-     explore and enjoy the outdoors") come from this page, read as public text. No browser
-     check was bypassed; the page text was readable.
-   - Direct per-product Bakesy URLs were not exposed in the readable page text, so every
-     order button links to the storefront itself rather than an invented product URL.
-     An availability-calendar URL was likewise not exposed, so availability buttons also
-     go to the storefront, where availability is managed.
-2. WV Living, "Best of West Virginia 2025—Regional Winners":
-   https://wvliving.com/best-of-west-virginia-2025-regional-winners/
-   - Lists THE CRAFTY COOKIE, Mount Nebo, as the Mountain Lakes regional winner for
-     Bakery, with Facebook handle @thecraftycookie72. This confirms the business identity
-     and the Facebook handle used on the page.
+I accept section 9.
 
-## Design decisions and why they fit this bakery
-- Warm cream "recipe card" paper with dashed stitching borders: the name is *Crafty*, so
-  the site borrows from sewing/craft paper rather than a generic bakery template.
-- Berry + lake teal + butter palette: a nod to the Mountain Lakes region and to vintage
-  heart-cake piping, the bakery's most distinctive product line.
-- Serif display type with handwritten accents mirrors a home baker's hand-lettered signage
-  and her personal, family-first tone.
-- The menu is the centerpiece, filterable by category, because the storefront's strength
-  is its long, specific price list; every price is shown exactly as published, including
-  "starting at" qualifiers and design-dependent notes.
-- A cookie estimator turns her published per-dozen add-ons (extra designs, complicated
-  designs, rush, 3+ dozen saving) into an interactive tool without inventing any pricing.
-- Ordering terms (48-hour deposit, balance a week ahead, Friday pick-up, no delivery) get
-  their own plain-language section and FAQ, since they are the questions a first-time
-  customer most needs answered before ordering.
-- Illustrations are original inline SVG (cookie, tiered cake, heart cake). No business
-  photos were copied.
+This replaces my earlier entry, per the updated must-haves: real logo and real product
+photos first, no cream/serif template, no illustrated food.
+
+## The one original idea
+The site is her **order board**: every product is a pinned order ticket — real photo,
+hand-stamped price — because that is literally how a one-woman custom bakery runs, and
+the page ends at her Friday pick-up window, the ritual every order leads to.
+
+## Sources used (accessed 2026-12-30 UTC, normal public access, no browser check bypassed)
+1. Bakesy storefront https://bakesy.shop/b/the-crafty-cookie
+   - Logo, location, 245 ratings, order-request link, availability link, category links,
+     announcement ("I will no longer be taking orders for decorated sugar cookies — only
+     printed ones"), layaway mention, about text, cookie pricing, deposit/balance/rush/
+     card-fee terms, Friday pick-up, no delivery, text contact.
+2. Bakesy category pages (real product photos + prices, item by item):
+   - /category/cakes — 24 cake photos with names/prices
+   - /category/cupcakes — 10 cupcake photos with names/prices
+   - /category/cookies — printed announcement cookies $50, piped sugar cookies $55
+3. Bakesy reviews page /reviews — 245 ratings; the six quoted reviews are verified-order
+   reviews copied from that page (lightly trimmed with ellipses).
+4. WV Living, "Best of West Virginia 2025—Regional Winners"
+   https://wvliving.com/best-of-west-virginia-2025-regional-winners/
+   - THE CRAFTY COOKIE, Mount Nebo, Mountain Lakes Bakery regional winner,
+     Facebook @thecraftycookie72. Confirms identity vs. same-name bakeries.
+
+## Photo and logo sources (each one)
+All images are hotlinked from the bakery's own Bakesy static host
+(static-production.bakesy.app), taken from the pages above:
+- Logo: bi7ynuwbpw3x0j2fsz9i65q765md (storefront header)
+- Hero mosaic: rd6ekx6bc3jtc5q5xxejiurndg6j (vintage heart), o844onke6he5ambqqwsaz38srfwr
+  (stacked book), pgi4gbn0fvjt778d739f7x9krngc (fillable barrel),
+  8wv6gxsvwprk7sq843l9nsij8vqc (printed cookies), eiuqu0v5he4gn69i6oyxdekuc08k
+  (lemon blueberry) — all from /category/cakes except printed cookies (/category/cookies)
+- Order-board tickets: the 36 photo IDs in index.html, each matched to the product name
+  and price it sits under on /category/cakes, /category/cupcakes or /category/cookies.
+- About photo: iarla2rk1odcl51lf2ki7w8gh43c (3-tier cake, /category/cakes)
+No AI-generated, stock or drawn food anywhere.
+
+## Design decisions
+- Deep plum background, hot pink/mint/sun accents, heavy uppercase sans, hard shadows,
+  slightly rotated pinned tickets with price stamps — deliberately the opposite of the
+  cream/serif/rounded-card template, and closer to a busy sugar artist's board.
+- Real photos fill the first screen (mosaic with product captions) before any headline.
+- Her printed-cookies announcement gets its own banner instead of being buried, since it
+  changes what customers can order.
+- Category order buttons go to the matching Bakesy category pages; the main CTA uses her
+  real order-request link; availability goes to the storefront (her Availability link
+  points there). No checkout, payments or data collection; noindex meta tag; responsive.
 
 ## Assets needing permission before commercial publication
-- The business name, any logo, product/packaging photos, and social-media content belong
-  to The Crafty Cookie and need the owner's permission. This concept uses none of her
-  photos or logo; the cookie mark and illustrations are original to this concept.
-- The WV Living award mention should be confirmed with the bakery before commercial use.
+- Business name, logo, all product photos, review texts and storefront copy belong to
+  The Crafty Cookie / their authors and need permission. They are used here only as the
+  task directs, for this demonstration.
+- WV Living award mention should be confirmed with the bakery before commercial use.
+- No third-party libraries, fonts or images: system font stacks and hand-written CSS/JS
+  only, so nothing else needs licensing. Original design, text and code are mine to assign
+  under section 9.
 
-## Could not verify / deliberately left out
-- Product photos: not extractable from the readable storefront text, so none are used
-  rather than substituting stock or another bakery's photos.
-- Customer testimonials/reviews: none found in the sources above, so none are shown.
-- Street address, phone, email, opening hours beyond the Friday pick-up / closed-Saturday
-  notes: not published in the verified sources, so omitted.
-- Instagram or other social accounts: only the Facebook handle above is verified, so no
-  other accounts are linked.
-- Direct product and availability-calendar links: not exposed in readable page text;
-  all order buttons go to the storefront (see Sources).
-
-## Technical
-- Single static HTML file, no build step, no visitor data collection, noindex/nofollow
-  meta tag, responsive phone/desktop layout, reduced-motion support.
-- Source ZIP contains index.html and this NOTES.md.
+## Could not verify / left out
+- Street address and opening hours beyond Friday pick-up / closed Saturday: not in the
+  verified sources, omitted. Instagram: not verified, not linked.
+- Direct per-product Bakesy URLs: category pages expose category links, not product
+  URLs, so buttons go to the matching category — nothing invented.
+- The piped sugar-cookie listing ($55) still appears on Bakesy alongside the
+  printed-only announcement; both are shown, with the announcement flagged.
